@@ -1,0 +1,243 @@
+.course-meta {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.course-update-badge {
+  background: #eaf2ef;
+  border: 1px solid #b9cec7;
+  border-radius: 999px;
+  color: var(--accent-dark);
+  font-size: 0.78em;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  padding: 2px 9px;
+  text-transform: uppercase;
+}
+
+.course-language-notice {
+  align-items: center;
+  background: linear-gradient(135deg, #edf7f4 0%, #f7fbfa 100%);
+  border: 1px solid #c7ddd7;
+  border-left: 4px solid var(--accent);
+  border-radius: 4px;
+  color: #254a45;
+  display: flex;
+  gap: 9px;
+  margin: 8px 0 24px;
+  padding: 10px 13px;
+}
+
+.course-language-notice i {
+  color: var(--accent-dark);
+  flex: 0 0 auto;
+}
+
+.course-section {
+  margin-bottom: 30px;
+}
+
+.course-section h4 {
+  color: var(--accent-dark);
+  font-size: 1em;
+  margin: 18px 0 8px;
+}
+
+.section-note {
+  color: var(--muted);
+  font-size: 0.92em;
+  margin: 10px 0 0;
+}
+
+.topic-grid {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 16px;
+}
+
+.topic-card {
+  background: var(--soft);
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+  padding: 13px 15px;
+}
+
+.topic-card strong,
+.topic-card span {
+  display: block;
+}
+
+.topic-card strong {
+  color: var(--accent-dark);
+  margin-bottom: 3px;
+}
+
+.topic-card span {
+  color: #435653;
+  font-size: 0.93em;
+}
+
+.general-information {
+  background: var(--soft);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  column-gap: 20px;
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  padding: 15px 17px;
+  row-gap: 9px;
+}
+
+.general-information dt {
+  color: var(--accent-dark);
+  font-weight: 700;
+}
+
+.general-information dd {
+  margin: 0;
+}
+
+.course-table-wrap {
+  border-bottom: 1px solid #3c4b47;
+  border-top: 2px solid #3c4b47;
+  overflow-x: auto;
+}
+
+.course-table {
+  border-collapse: collapse;
+  font-size: 0.92em;
+  min-width: 580px;
+  width: 100%;
+}
+
+.course-table th,
+.course-table td {
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.course-table thead th {
+  border-bottom: 1px solid #3c4b47;
+  color: var(--accent-dark);
+  font-weight: 700;
+}
+
+.course-table tbody tr + tr td {
+  border-top: 1px solid var(--rule);
+}
+
+.staff-table th:nth-child(2),
+.staff-table td:nth-child(2),
+.schedule-table th:first-child,
+.schedule-table td:first-child,
+.lab-table th:first-child,
+.lab-table td:first-child {
+  text-align: center;
+  white-space: nowrap;
+}
+
+.name-placeholder {
+  border-bottom: 1px solid #9baba7;
+  display: inline-block;
+  min-width: 150px;
+  width: 75%;
+}
+
+.objective-list li,
+.rules-list li {
+  margin-bottom: 7px;
+}
+
+.policy-card {
+  background: #f1f3f2;
+  border-left: 4px solid #8d9995;
+  border-radius: 5px;
+  color: #343c39;
+  margin-top: 17px;
+  padding: 13px 16px;
+}
+
+.policy-card ul {
+  margin-bottom: 0;
+}
+
+.policy-card li {
+  margin-bottom: 6px;
+}
+
+.two-column-section {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.compact-list {
+  border-bottom: 1px solid #3c4b47;
+  border-top: 2px solid #3c4b47;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.compact-list li {
+  border-top: 1px solid var(--rule);
+  display: flex;
+  gap: 14px;
+  justify-content: space-between;
+  padding: 7px 9px;
+}
+
+.compact-list li:first-child {
+  border-top: 0;
+}
+
+.compact-list .total {
+  background: var(--soft);
+  border-top: 2px solid #3c4b47;
+  color: var(--accent-dark);
+}
+
+.reference-list {
+  margin-bottom: 0;
+  padding-left: 24px;
+}
+
+.reference-list li {
+  margin-bottom: 8px;
+}
+
+.official-course-link {
+  border-top: 1px solid var(--rule);
+  margin-top: 10px;
+  padding-top: 18px;
+}
+
+@media print, screen and (max-width: 700px) {
+  .topic-grid,
+  .two-column-section {
+    grid-template-columns: 1fr;
+  }
+
+  .general-information {
+    grid-template-columns: 1fr;
+    row-gap: 4px;
+  }
+
+  .general-information dd:not(:last-child) {
+    margin-bottom: 8px;
+  }
+}
+
+@media print, screen and (max-width: 480px) {
+  .course-update-badge {
+    font-size: 0.7em;
+  }
+
+  .topic-card {
+    padding: 11px 12px;
+  }
+}
