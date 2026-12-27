@@ -12,6 +12,14 @@
 }
 
 
+@misc{yi2026algebraic,
+  title={Two new algebraic observers for non-uniformly observable state-affine systems},
+  author={Yi, Bowen and Ortega, Romeo and Zarina, Olga and Bobtsov, Alexey and Pyrkin, Anton},
+  note={Submitted},
+  year={2026}
+}
+
+
 @misc{meyer2026distributed,
   title={Distributed range-based localization using PEBO},
   author={Meyer, Jérémy and Le Ny, Jerome and Yi, Bowen},
